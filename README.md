@@ -1,30 +1,13 @@
-# Hi, I'm Ahmet Ozan Okudan 👋
+## Hi, I'm Ozan
 
-**MIS Student at Marmara University | Co-Founder of CyberOFA Studios | App Developer**
+I'm in my second year of the English-taught Management Information Systems program at Marmara University. I build apps for Android and macOS, and I’m interested in cybersecurity.
 
-I'm a second-year Management Information Systems (English) student at Marmara University in Istanbul, Türkiye. My interests include cybersecurity, application development, and AI-assisted software development (vibe coding). I enjoy turning ideas into practical digital products while developing my technical and business skills.
+### What I've built
 
-## Featured projects
+**FitOFA** is an Android app for tracking daily calories and changes in weight. My partner and I co-founded [CyberOFA Studios](https://cyberofastudios.github.io/) and published FitOFA on Google Play.
 
-| Project | Description |
-| --- | --- |
-| **FitOFA** | A calorie tracking and weight management app co-developed under CyberOFA Studios and published on Google Play. |
-| **OFA Photo** | A desktop photo editing application designed for macOS. |
-| **[CyberOFA Studios](https://cyberofastudios.github.io/)** | The studio I co-founded with my partner to build and publish digital products. |
+**OFA Photo** started with a small problem I had on my Mac. I wanted to crop a photo, correct the perspective and export a copy without touching the original. One detail I care about is how thin the guides are. When I’m lining up a crop, a thick line can hide the very edge I’m trying to see.
 
-## Experience & leadership
+I also work part-time as an Online Auction & Digital Operations Specialist at **Art Vizyon Gallery**. At Marmara, I serve on the board of **MISS** and co-lead the event planning team.
 
-- **CyberOFA Studios** — Co-Founder & App Developer
-- **Art Vizyon Gallery** — Online Auction & Digital Operations Specialist (Part-time, Hybrid)
-- **Marmara University MISS Student Club** — Board Member & Co-Head of the Event Planning Department
-
-## Technical interests
-
-- Cybersecurity and information systems
-- Mobile and desktop application development
-- AI-assisted development (vibe coding)
-- Digital products and operations
-
-## Connect with me
-
-[LinkedIn](https://www.linkedin.com/in/ahmet-ozan-okudan-845b19325/) · [CyberOFA Studios](https://cyberofastudios.github.io/)
+[LinkedIn](https://www.linkedin.com/in/ahmet-ozan-okudan-845b19325/)
